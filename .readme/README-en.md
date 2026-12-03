@@ -23,7 +23,7 @@ AutoJs4 is a JavaScript automation tool for Android with accessibility service s
 
 Auto.js was first released by [hyb1996](https://github.com/hyb1996) on `2017/01/27`, and maintenance ended on `2020/03/13`. AutoJs4 began development from that release on `2023/04/11` and remains free and open source.
 
-[Download AutoJs4](https://github.com/SuperMonster003/AutoJs4/releases) / [Report an issue](https://github.com/SuperMonster003/AutoJs4/issues) / [In-app Simplified Chinese release history](https://github.com/SuperMonster003/AutoJs4/blob/master/app/src/main/assets/doc/CHANGELOG.md).
+[Download AutoJs4](https://github.com/SuperMonster003/AutoJs4/releases) / [Issue history](https://github.com/SuperMonster003/AutoJs4/issues) / [In-app Simplified Chinese release history](https://github.com/SuperMonster003/AutoJs4/blob/master/app/src/main/assets/doc/CHANGELOG.md).
 
 ## Original document archive
 
@@ -31,13 +31,13 @@ The [original Auto.js 4.1.1 Alpha2 repository introduction](https://github.com/S
 
 ## Related projects
 
-[AutoJs4](https://github.com/SuperMonster003/AutoJs4) is the behavioral baseline of [AutoJs6](http://project.autojs6.com): apart from a few specific cases, scripts that run correctly on AutoJs4 should produce exactly the same effects and results on AutoJs6.
+[AutoJs4](https://github.com/SuperMonster003/AutoJs4) is the behavioral baseline of [AutoJs6](https://github.com/SuperMonster003/AutoJs6): apart from a few specific cases, scripts that run correctly on AutoJs4 should produce exactly the same effects and results on AutoJs6.
 
-[AutoJs4-Documentation](https://github.com/SuperMonster003/AutoJs4-Documentation) preserves the applicable open-source Auto.js `4.1.0` documentation and serves as the reference baseline of [AutoJs6-Documentation](http://docs-project.autojs6.com). The application version `4.1.1 Alpha2` and documentation version `4.1.0` are distinct labels.
+[AutoJs4-Documentation](https://github.com/SuperMonster003/AutoJs4-Documentation) preserves the applicable open-source Auto.js `4.1.0` documentation and serves as the reference baseline of [AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation). The application version `4.1.1 Alpha2` and documentation version `4.1.0` are distinct labels.
 
 [AutoJs6-Plugin-AutoJs4-Runtime](https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime) embeds the AutoJs4 engine modules `autojs`, `common`, and `automator` through a Git submodule and runs scripts in a separate process. "Run with AutoJs4" in the AutoJs6 file manager enables result comparisons without installing AutoJs4 separately.
 
-[AutoJs6](http://project.autojs6.com) continues development from Auto.js. [AutoJs6-Documentation](http://docs-project.autojs6.com) supplies the shared content source for its [online documentation](https://docs.autojs6.com) and offline documentation plugin.
+[AutoJs6](https://github.com/SuperMonster003/AutoJs6) continues development from Auto.js. [AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation) supplies the shared content source for its [online documentation](https://supermonster003.github.io/AutoJs6-Documentation) and offline documentation plugin.
 
 ## Features
 

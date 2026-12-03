@@ -23,7 +23,7 @@ AutoJs4 أداة لأتمتة Android باستخدام JavaScript مع دعم خ
 
 نشر [hyb1996](https://github.com/hyb1996) أول إصدار من Auto.js في `2017/01/27`, وانتهت صيانته في `2020/03/13`. بدأ تطوير AutoJs4 انطلاقا من ذلك الإصدار في `2023/04/11`, ولا يزال مجانيا ومفتوح المصدر.
 
-[تنزيل AutoJs4](https://github.com/SuperMonster003/AutoJs4/releases) / [الإبلاغ عن مشكلة](https://github.com/SuperMonster003/AutoJs4/issues) / [سجل الإصدارات داخل التطبيق بالصينية المبسطة](https://github.com/SuperMonster003/AutoJs4/blob/master/app/src/main/assets/doc/CHANGELOG.md).
+[تنزيل AutoJs4](https://github.com/SuperMonster003/AutoJs4/releases) / [سجل المشاكل](https://github.com/SuperMonster003/AutoJs4/issues) / [سجل الإصدارات داخل التطبيق بالصينية المبسطة](https://github.com/SuperMonster003/AutoJs4/blob/master/app/src/main/assets/doc/CHANGELOG.md).
 
 ## أرشيف الوثائق الأصلية
 
@@ -31,13 +31,13 @@ AutoJs4 أداة لأتمتة Android باستخدام JavaScript مع دعم خ
 
 ## المشاريع ذات الصلة
 
-[AutoJs4](https://github.com/SuperMonster003/AutoJs4) هو المرجع السلوكي لـ [AutoJs6](http://project.autojs6.com): باستثناء حالات محددة قليلة, ينبغي أن تعطي البرامج النصية التي تعمل بشكل صحيح في AutoJs4 التأثيرات والنتائج نفسها تماما في AutoJs6.
+[AutoJs4](https://github.com/SuperMonster003/AutoJs4) هو المرجع السلوكي لـ [AutoJs6](https://github.com/SuperMonster003/AutoJs6): باستثناء حالات محددة قليلة, ينبغي أن تعطي البرامج النصية التي تعمل بشكل صحيح في AutoJs4 التأثيرات والنتائج نفسها تماما في AutoJs6.
 
-يحفظ [AutoJs4-Documentation](https://github.com/SuperMonster003/AutoJs4-Documentation) المحتوى المناسب لوثائق الإصدار المفتوح المصدر Auto.js `4.1.0`, ويعد مرجعا لـ [AutoJs6-Documentation](http://docs-project.autojs6.com). إصدار التطبيق `4.1.1 Alpha2` وإصدار الوثائق `4.1.0` تسميتان مختلفتان.
+يحفظ [AutoJs4-Documentation](https://github.com/SuperMonster003/AutoJs4-Documentation) المحتوى المناسب لوثائق الإصدار المفتوح المصدر Auto.js `4.1.0`, ويعد مرجعا لـ [AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation). إصدار التطبيق `4.1.1 Alpha2` وإصدار الوثائق `4.1.0` تسميتان مختلفتان.
 
 يتضمن [AutoJs6-Plugin-AutoJs4-Runtime](https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime) وحدات محرك AutoJs4 وهي `autojs` و `common` و `automator` عبر وحدة Git فرعية, ويشغل البرامج النصية في عملية مستقلة. يتيح خيار "التشغيل باستخدام AutoJs4" في مدير ملفات AutoJs6 مقارنة النتائج دون تثبيت AutoJs4 بشكل منفصل.
 
-يواصل [AutoJs6](http://project.autojs6.com) تطوير Auto.js. يوفر [AutoJs6-Documentation](http://docs-project.autojs6.com) المصدر المشترك للمحتوى في [الوثائق عبر الإنترنت](https://docs.autojs6.com) وإضافة الوثائق دون اتصال.
+يواصل [AutoJs6](https://github.com/SuperMonster003/AutoJs6) تطوير Auto.js. يوفر [AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation) المصدر المشترك للمحتوى في [الوثائق عبر الإنترنت](https://supermonster003.github.io/AutoJs6-Documentation) وإضافة الوثائق دون اتصال.
 
 ## الميزات
 

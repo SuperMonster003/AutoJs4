@@ -23,7 +23,7 @@ AutoJs4 是 Android 平台支援無障礙服務的 JavaScript 自動化工具. �
 
 Auto.js 由 [hyb1996](https://github.com/hyb1996) 於 `2017/01/27` 首次發佈, 於 `2020/03/13` 停止維護. AutoJs4 於 `2023/04/11` 開始在該版本基礎上繼續開發, 保持開源免費.
 
-[下載 AutoJs4](https://github.com/SuperMonster003/AutoJs4/releases) / [問題回報](https://github.com/SuperMonster003/AutoJs4/issues) / [應用內簡體中文發行歷史](https://github.com/SuperMonster003/AutoJs4/blob/master/app/src/main/assets/doc/CHANGELOG.md).
+[下載 AutoJs4](https://github.com/SuperMonster003/AutoJs4/releases) / [問題記錄](https://github.com/SuperMonster003/AutoJs4/issues) / [應用內簡體中文發行歷史](https://github.com/SuperMonster003/AutoJs4/blob/master/app/src/main/assets/doc/CHANGELOG.md).
 
 ## 原始文檔留存
 
@@ -31,13 +31,13 @@ Auto.js 由 [hyb1996](https://github.com/hyb1996) 於 `2017/01/27` 首次發佈,
 
 ## 關聯項目
 
-[AutoJs4](https://github.com/SuperMonster003/AutoJs4) 是 [AutoJs6](http://project.autojs6.com) 的行為基準: 除少數特定情況外, 在 AutoJs4 正常運行的腳本, 在 AutoJs6 上也應具有完全一致的效果與結果.
+[AutoJs4](https://github.com/SuperMonster003/AutoJs4) 是 [AutoJs6](https://github.com/SuperMonster003/AutoJs6) 的行為基準: 除少數特定情況外, 在 AutoJs4 正常運行的腳本, 在 AutoJs6 上也應具有完全一致的效果與結果.
 
-[AutoJs4-Documentation](https://github.com/SuperMonster003/AutoJs4-Documentation) 保留 Auto.js `4.1.0` 開源版文檔的適用內容, 是 [AutoJs6-Documentation](http://docs-project.autojs6.com) 的參考基準. 應用的 `4.1.1 Alpha2` 與文檔的 `4.1.0` 是不同的版本標記.
+[AutoJs4-Documentation](https://github.com/SuperMonster003/AutoJs4-Documentation) 保留 Auto.js `4.1.0` 開源版文檔的適用內容, 是 [AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation) 的參考基準. 應用的 `4.1.1 Alpha2` 與文檔的 `4.1.0` 是不同的版本標記.
 
 [AutoJs6-Plugin-AutoJs4-Runtime](https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime) 透過 Git submodule 內嵌 AutoJs4 的 `autojs`, `common`, `automator` 引擎模組, 在獨立進程中運行腳本. AutoJs6 檔案管理器的 "使用 AutoJs4 運行" 可用於對照結果, 無需另外安裝 AutoJs4.
 
-[AutoJs6](http://project.autojs6.com) 是 Auto.js 的後續開發項目. [AutoJs6-Documentation](http://docs-project.autojs6.com) 為其 [線上文檔](https://docs.autojs6.com) 與離線文檔插件提供共同的內容源.
+[AutoJs6](https://github.com/SuperMonster003/AutoJs6) 是 Auto.js 的後續開發項目. [AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation) 為其 [線上文檔](https://supermonster003.github.io/AutoJs6-Documentation) 與離線文檔插件提供共同的內容源.
 
 ## 功能
 
